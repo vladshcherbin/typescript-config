@@ -1,0 +1,29 @@
+{
+  "name": "@shcherbin/typescript-config",
+  "description": "Shareable TypeScript config",
+  "version": "0.1.0",
+  "author": "Vlad Shcherbin <vlad.shcherbin@gmail.com>",
+  "repository": "vladshcherbin/typescript-config",
+  "exports": {
+    ".": "./tsconfig.json"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.0"
+  },
+  "files": [
+    "readme.md",
+    "tsconfig.json"
+  ],
+  "keywords": [
+    "typescript",
+    "tsconfig",
+    "config",
+    "strict"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "license": "MIT"
+}
