@@ -1,7 +1,7 @@
 {
   "name": "@shcherbin/typescript-config",
   "description": "Shareable TypeScript config",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": "Vlad Shcherbin <vlad.shcherbin@gmail.com>",
   "repository": "vladshcherbin/typescript-config",
   "exports": {
