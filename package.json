@@ -5,7 +5,8 @@
   "author": "Vlad Shcherbin <vlad.shcherbin@gmail.com>",
   "repository": "vladshcherbin/typescript-config",
   "exports": {
-    ".": "./tsconfig.json"
+    ".": "./tsconfig.json",
+    "./package.json": "./package.json"
   },
   "peerDependencies": {
     "typescript": "^6.0.0"
