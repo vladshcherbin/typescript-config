@@ -5,15 +5,7 @@ Shareable TypeScript config with strict type checking, verbatim module syntax, a
 ## Install
 
 ```sh
-pnpm add @shcherbin/typescript-config -D
-```
-
-```sh
-yarn add @shcherbin/typescript-config -D
-```
-
-```sh
-npm install @shcherbin/typescript-config -D
+npm add @shcherbin/typescript-config -D
 ```
 
 ## Usage
